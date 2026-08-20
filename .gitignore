@@ -1,0 +1,28 @@
+# C build output
+*.o
+/master
+/alimentazione
+/attivatore
+/atomo
+/console
+/inibitore
+
+# Duplicate local build artifacts
+/* 2
+/* 2.o
+
+# Runtime state and IPC monitor output
+/runtime/
+
+# Python environment and caches
+/.venv-monitor/
+__pycache__/
+*.py[cod]
+
+# Editor and operating-system metadata
+.DS_Store
+.idea/
+.vscode/
+
+# Original assignment distributed by the course
+/20231222_Progetto_SO_DEFINITIVO_2023_24.pdf
